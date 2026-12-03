@@ -14,8 +14,9 @@ Last updated: 2026-12-03. Rules: [README.md](README.md). Only the state on
 
 ## Can start now
 
-- 001, as soon as this repository has an `origin` remote (owner open, D1 in
-  MSpice `docs/OPEN_QUESTIONS.md`). Without a remote no lock is possible.
+- 001. Remote since 2026-12-03:
+  [H-Held/MSpice-kicad-source-mirror](https://github.com/H-Held/MSpice-kicad-source-mirror),
+  branch `mspice-eda/10.0-dev`. Large repository: `git clone --depth 1 --branch mspice-eda/10.0-dev <url>` is enough to work and to push locks.
 
 ## Waiting (and why)
 
