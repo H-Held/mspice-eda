@@ -1,11 +1,16 @@
 # Ticket board
 
-Last updated: 2026-11-29. Rules: [README.md](README.md). Only the state on
+Last updated: 2026-12-03. Rules: [README.md](README.md). Only the state on
 `mspice-eda/10.0-dev` counts.
 
 | # | Title | Status | Difficulty | Locked by | Target | Needs |
 |---|---|---|---|---|---|---|
 | 001 | [Build the unmodified fork with MSVC](001-msvc-build/rd.md) | ready | hard | - | mspice-eda/10.0-dev | none |
+| 002 | [Schematic IPC commands in eeschema](002-sch-ipc-commands/rd.md) | blocked | expert | - | mspice-eda/10.0-dev | eda#001: fork builds with MSVC |
+| 003 | [Python interface for the schematic editor](003-sch-python-interface/rd.md) | blocked | hard | - | mspice-eda/10.0-dev | eda#002: schematic IPC commands merged |
+| 004 | [Event channel: live events from both editors](004-event-channel/rd.md) | blocked | expert | - | mspice-eda/10.0-dev | eda#001, eda#005 |
+| 005 | [Version info and compatibility check](005-version-info/rd.md) | blocked | medium | - | mspice-eda/10.0-dev | eda#001 |
+| 006 | [Common installer with separate MSpice package](006-installer/rd.md) | blocked | hard | - | mspice-eda/10.0-dev | eda#001, eda#005, MSpice#020 |
 
 ## Can start now
 
@@ -14,8 +19,13 @@ Last updated: 2026-11-29. Rules: [README.md](README.md). Only the state on
 
 ## Waiting (and why)
 
-None. New feature tickets get `Needs: MSpice#002`. Exceptions:
-[product plan](../docs/PRODUCT_PLAN.md#order).
+- 002, 005: need eda#001.
+- 003: needs eda#002 (and so eda#001).
+- 004: needs eda#001 and eda#005.
+- 006: needs eda#001, eda#005 and MSpice#020 (`mspice --version --json`).
+
+MSpice#002 is done (2026-12-02). New feature tickets need no
+`Needs: MSpice#002`.
 
 ## Stale locks
 
