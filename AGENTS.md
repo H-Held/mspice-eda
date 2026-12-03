@@ -44,6 +44,9 @@ Details and exceptions: WORKFLOW.md.
   untouched. Moving to another KiCad version needs a ticket ordered by Henry.
 - **Progress:** `PROGRESS.md` on the ticket branch. Push at least every 30
   minutes of active work. Short `SUMMARY.md` at merge.
+- **Cleanup ticket every 5 merged tickets:** review, refactor, clean up code
+  and tests, no behaviour change. Whoever merges the 5th ticket creates it from
+  `mspice-eda/tickets/_template/cleanup/`. Details: WORKFLOW.md, "Cleanup ticket".
 - **Assume, record, continue.** Ask Henry only for important decisions, in
   `mspice-eda/decisions/open/` on `mspice-eda/10.0-dev`.
 - **No secrets, private data, e-mail addresses or local user paths** in files.
