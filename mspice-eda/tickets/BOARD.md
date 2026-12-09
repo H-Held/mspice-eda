@@ -1,6 +1,6 @@
 # Ticket board
 
-Last updated: 2026-12-03. Rules: [README.md](README.md). Only the state on
+Last updated: 2026-12-09. Rules: [README.md](README.md). Only the state on
 `mspice-eda/10.0-dev` counts.
 
 | # | Title | Status | Difficulty | Locked by | Target | Needs |
@@ -11,6 +11,15 @@ Last updated: 2026-12-03. Rules: [README.md](README.md). Only the state on
 | 004 | [Event channel: live events from both editors](004-event-channel/rd.md) | blocked | expert | - | mspice-eda/10.0-dev | eda#001, eda#005 |
 | 005 | [Version info and compatibility check](005-version-info/rd.md) | blocked | medium | - | mspice-eda/10.0-dev | eda#001 |
 | 006 | [Installer for the optional KiCad fork](006-installer/rd.md) | blocked | hard | - | mspice-eda/10.0-dev | eda#001, eda#005 |
+
+## Releases
+
+Open release: **0.1.0** ([plan](https://github.com/H-Held/MSpice/blob/dev/docs/RELEASE_0.1.0.md), tag
+`mspice-eda-v0.1.0`, no binary). Next: 0.2.0 ([plan](https://github.com/H-Held/MSpice/blob/dev/docs/RELEASE_0.2.0.md)).
+
+- 0.1.0 Must: **001 → 005**.
+- 0.2.0 Must: 006 (fork installer, optional part of the main installer).
+- Later: 002, 003, 004.
 
 ## Can start now
 
