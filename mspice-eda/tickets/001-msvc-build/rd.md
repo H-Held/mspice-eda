@@ -36,8 +36,9 @@ on Windows. Others can repeat the build.
 
 ## Edge cases and errors
 
-- Visual Studio missing on Henry's PC: install it only after Henry's explicit
-  release. Open a decision.
+- Build machine: any Windows x64 machine of the worker (Henry, 2026-12-09:
+  Dennis may use his own). Visual Studio missing there: install it as R1
+  allows. Do not install anything on Henry's PC without his explicit release.
 - Build or test fails on the unmodified base: document the cause. A KiCad code
   change is a separate ticket.
 
@@ -56,3 +57,6 @@ on Windows. Others can repeat the build.
   Windows.
 - 2026-11-29: 60 GB, from
   [KiCad's guide](https://dev-docs.kicad.org/en/build/windows-msvc/).
+- 2026-12-09: Henry: eda#001 may run on Dennis's own Windows machine; R6
+  documents it so others can repeat the build. A Windows installer is wanted
+  later (fork: eda#006; main installer for MSpice and Studio: own ticket).
