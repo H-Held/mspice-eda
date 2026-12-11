@@ -1,6 +1,6 @@
 # Ticket board
 
-Last updated: 2026-12-09. Rules: [README.md](README.md). Only the state on
+Last updated: 2026-12-11. Rules: [README.md](README.md). Only the state on
 `mspice-eda/10.0-dev` counts.
 
 | # | Title | Status | Difficulty | Locked by | Target | Needs |
@@ -11,6 +11,7 @@ Last updated: 2026-12-09. Rules: [README.md](README.md). Only the state on
 | 004 | [Event channel: live events from both editors](004-event-channel/rd.md) | blocked | expert | - | mspice-eda/10.0-dev | eda#001, eda#005 |
 | 005 | [Version info and compatibility check](005-version-info/rd.md) | blocked | medium | - | mspice-eda/10.0-dev | eda#001 |
 | 006 | [Installer for the optional KiCad fork](006-installer/rd.md) | blocked | hard | - | mspice-eda/10.0-dev | eda#001, eda#005 |
+| 007 | [Live results panel in the PCB editor (layout checks and Monte Carlo while placing)](007-live-results-panel/rd.md) | blocked | hard | - | mspice-eda/10.0-dev | eda#004, MSpice#113 |
 
 ## Releases
 
@@ -29,6 +30,7 @@ Open release: **0.1.0** ([plan](https://github.com/H-Held/MSpice/blob/dev/docs/R
 
 ## Waiting (and why)
 
+- 007: needs eda#004 (event channel) and MSpice#113 (`mspice live`) (Henry, 2026-12-11).
 - 002, 005: need eda#001.
 - 003: needs eda#002 (and so eda#001).
 - 004: needs eda#001 and eda#005.
